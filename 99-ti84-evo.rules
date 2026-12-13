@@ -1,0 +1,2 @@
+# Optional access for the TI-84 Evo only. Install as root in /etc/udev/rules.d/.
+SUBSYSTEM=="usb", ATTR{idVendor}=="0451", ATTR{idProduct}=="e018", MODE="0660", GROUP="plugdev", TAG+="uaccess"
